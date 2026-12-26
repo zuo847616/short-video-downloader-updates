@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "url": "https://github.com/zuo847616/short-video-downloader-updates/releases/latest/download/app.apk",
-  "note": "1) 解析加了备用源：主源失败自动切换，成功率高一些\n2) 更新检查改走公网，不再依赖家里电脑\n3) 完全独立运行：手机有流量或 WiFi 就能解析和下载"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "url": "https://cdn.jsdelivr.net/gh/zuo847616/short-video-downloader-updates@v1.7/app.apk",
+  "note": "1) 新增「手机 ⇄ 电脑 文件互传」：填一次电脑地址，就能上传手机文件到电脑、把电脑里的文件收进手机（存到「下载/互传」）\n2) 升级包下载改走国内能直连的线路，手机上不会再卡在 0%\n3) 解析、下载视频仍然完全独立，有流量或 WiFi 就能用"
 }
