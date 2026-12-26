@@ -1,0 +1,6 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4",
+  "url": "https://github.com/zuo847616/short-video-downloader-updates/releases/latest/download/app.apk",
+  "note": "1) 解析加了备用源：主源失败自动切换，成功率高一些\n2) 更新检查改走公网，不再依赖家里电脑\n3) 完全独立运行：手机有流量或 WiFi 就能解析和下载"
+}
