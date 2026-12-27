@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "url": "https://cdn.jsdelivr.net/gh/zuo847616/short-video-downloader-updates@v1.7/app.apk",
-  "note": "1) 新增「手机 ⇄ 电脑 文件互传」：填一次电脑地址，就能上传手机文件到电脑、把电脑里的文件收进手机（存到「下载/互传」）\n2) 升级包下载改走国内能直连的线路，手机上不会再卡在 0%\n3) 解析、下载视频仍然完全独立，有流量或 WiFi 就能用"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "url": "https://cdn.jsdelivr.net/gh/zuo847616/short-video-downloader-updates@v1.8/app.apk",
+  "note": "1) 修好互传下载：以前在 Android 10 以上点下载没反应、下载/互传里也找不到文件，现在自己下载并直接存到 系统「下载」/互传/，完成后弹窗带「打开」按钮\n2) 互传页右上角新增「已收到」，在 App 里就能看到收过的文件，点一下直接打开\n3) 下载有实时进度，失败会写明原因（服务没开/不同网络等）"
 }
